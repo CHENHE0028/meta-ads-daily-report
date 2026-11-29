@@ -1,93 +1,93 @@
 {
-  "reportDate": "2026-11-27",
-  "baselineRange": "2026-11-21 至 2026-11-27",
-  "generatedAtLabel": "2026-11-28 09:00（Asia/Shanghai）",
+  "reportDate": "2026-11-28",
+  "baselineRange": "2026-11-22 至 2026-11-28",
+  "generatedAtLabel": "2026-11-29 09:00（Asia/Shanghai）",
   "disclaimer": "Meta 归因潜客不等同于 CRM 合格潜客。页面仅展示金麦广告汇总数据，不包含 Token、潜客个人资料、账户调整记录或操作人员信息。因未取得收入数据，本报告不计算 ROAS。",
   "account": {
     "shortName": "金麦",
     "name": "山东金麦矿产品有限公司",
     "currency": "USD",
-    "summary": "11 月 27 日花费 USD 51.00，获得 22 个 Meta 归因潜客；昨日 CPL USD 2.32，链接 CTR 2.05%。",
+    "summary": "11 月 28 日花费 USD 36.97，获得 7 个 Meta 归因潜客；昨日 CPL USD 5.28，链接 CTR 1.90%。",
     "status": {
-      "label": "效率提升",
-      "tone": "positive"
+      "label": "效率回落",
+      "tone": "negative"
     },
     "kpis": [
       {
         "label": "昨日花费",
-        "value": 51.0,
+        "value": 36.97,
         "format": "currency",
-        "note": "较七日日均下降 31.9%"
+        "note": "较七日日均下降 48.5%"
       },
       {
         "label": "昨日潜客",
-        "value": 22,
+        "value": 7,
         "format": "number",
-        "note": "Meta 归因，CPL USD 2.32",
-        "tone": "positive"
+        "note": "Meta 归因，CPL USD 5.28",
+        "tone": "negative"
       },
       {
         "label": "昨日链接点击",
-        "value": 474,
+        "value": 286,
         "format": "number",
-        "note": "链接 CTR 2.05%"
+        "note": "链接 CTR 1.90%"
       },
       {
         "label": "昨日展示",
-        "value": 23071,
+        "value": 15083,
         "format": "number",
-        "note": "覆盖 18,008"
+        "note": "覆盖 12,578"
       },
       {
         "label": "七日潜客",
-        "value": 136,
+        "value": 132,
         "format": "number",
-        "note": "七日花费 USD 524.36"
+        "note": "七日花费 USD 502.64"
       },
       {
         "label": "七日 CPL",
-        "value": 3.86,
+        "value": 3.81,
         "format": "currency",
-        "note": "昨日 CPL 较七日低 39.9%",
-        "tone": "positive"
+        "note": "昨日 CPL 较七日高 38.6%",
+        "tone": "negative"
       }
     ],
     "adsets": [
       {
         "name": "潜客 - TCCA - 2026.10.8",
-        "spend": 167.4,
-        "leads": 63,
-        "cpl": 2.66,
-        "linkClicks": 1618,
-        "linkCtr": 2.35
+        "spend": 160.42,
+        "leads": 59,
+        "cpl": 2.72,
+        "linkClicks": 1568,
+        "linkCtr": 2.38
       },
       {
         "name": "潜客 - PAM - 2026.10.8",
-        "spend": 110.26,
-        "leads": 30,
-        "cpl": 3.68,
-        "linkClicks": 817,
-        "linkCtr": 1.96
+        "spend": 104.48,
+        "leads": 33,
+        "cpl": 3.17,
+        "linkClicks": 836,
+        "linkCtr": 1.98
       },
       {
         "name": "潜客 - SAP - 2026.10.8",
-        "spend": 102.4,
-        "leads": 43,
-        "cpl": 2.38,
-        "linkClicks": 1326,
-        "linkCtr": 3.17
+        "spend": 104.41,
+        "leads": 40,
+        "cpl": 2.61,
+        "linkClicks": 1254,
+        "linkCtr": 2.94
       },
       {
         "name": "帖子：\"Su arıtma kimyasalları tedarikçisi mi arıyorsunuz?\"",
-        "spend": 85.15,
+        "spend": 78.43,
         "leads": 0,
         "cpl": null,
-        "linkClicks": 112,
-        "linkCtr": 0.53
+        "linkClicks": 101,
+        "linkCtr": 0.52
       },
       {
         "name": "帖子：\"PAM, SAP, TCCA, SDIC, PolyDADMAC — TURKCHEM’de...\"",
-        "spend": 33.11,
+        "spend": 33.13,
         "leads": 0,
         "cpl": null,
         "linkClicks": 44,
@@ -95,48 +95,48 @@
       },
       {
         "name": "贴文互动 - 土耳其展会 - 2026.11.11",
-        "spend": 26.04,
+        "spend": 21.77,
         "leads": 0,
         "cpl": null,
-        "linkClicks": 1,
-        "linkCtr": 0.01
+        "linkClicks": 0,
+        "linkCtr": 0.0
       }
     ],
     "creatives": [
       {
-        "name": "TCCA - 拼图 - 2026.10.23",
-        "spend": 95.67,
-        "leads": 31,
-        "cpl": 3.09,
-        "note": "七日 31 个潜客，CPL USD 3.09",
+        "name": "SAP - 农业保水用途单图 - 2026.10.30",
+        "spend": 75.46,
+        "leads": 35,
+        "cpl": 2.16,
+        "note": "七日 35 个潜客，CPL USD 2.16",
         "tone": "positive"
       },
       {
-        "name": "SAP - 农业保水用途单图 - 2026.10.30",
-        "spend": 89.47,
-        "leads": 39,
-        "cpl": 2.29,
-        "note": "七日 39 个潜客，CPL USD 2.29",
+        "name": "TCCA - 拼图 - 2026.10.23",
+        "spend": 81.09,
+        "leads": 27,
+        "cpl": 3.0,
+        "note": "七日 27 个潜客，CPL USD 3.00",
         "tone": "positive"
       },
       {
         "name": "帖子：\"Su arıtma kimyasalları tedarikçisi mi arıyorsunuz?\"",
-        "spend": 85.15,
+        "spend": 78.43,
         "leads": 0,
         "cpl": null,
-        "note": "七日花费 USD 85.15，无潜客",
+        "note": "七日花费 USD 78.43，无潜客",
         "tone": "negative"
       }
     ],
     "priorities": [
-      "昨日 CPL USD 2.32，较七日改善 39.9%；花费较七日日均下降 31.9%。",
-      "潜客 - TCCA - 2026.10.8 昨日 12 个潜客，CPL USD 1.39；潜客 - PAM - 2026.10.8 昨日 6 个潜客，CPL USD 2.07。",
-      "非潜客目标昨日产生 5 次对话开启，按对话质量评估，不与潜客 CPL 混算。"
+      "昨日花费较七日日均下降 48.5%，CPL USD 5.28，较七日水平上升 38.6%。",
+      "七日 SAP 素材 CPL USD 2.16，TCCA 拼图 CPL USD 3.00，继续作为效率基准。",
+      "对话素材七日花费 USD 111.56 且无潜客；应按有效对话质量评估，不与潜客 CPL 混算。"
     ],
     "recommendations": [
-      "保持低 CPL 潜客组稳定投放，并用 CRM 合格率复核线索质量。",
-      "对高花费无潜客的非潜客/对话素材单独按目标评估，避免与潜客指标混算。",
-      "新素材至少观察 2–3 天或形成足够转化样本后再决定放量。"
+      "先维持潜客组预算稳定，观察 1–2 个完整自然日，避免因单日 7 个潜客样本过度调整。",
+      "优先复用 SAP、TCCA 的低 CPL 素材结构，并用 CRM 合格率复核线索质量。",
+      "暂停状态的对话/互动广告保留独立目标复盘，不与潜客广告直接比较。"
     ]
   }
 }
