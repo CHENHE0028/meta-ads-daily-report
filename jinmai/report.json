@@ -1,13 +1,13 @@
 {
-  "reportDate": "2026-12-17",
-  "baselineRange": "2026-12-11 至 2026-12-17",
-  "generatedAtLabel": "2026-12-18 09:00（Asia/Shanghai）",
+  "reportDate": "2026-12-18",
+  "baselineRange": "2026-12-12 至 2026-12-18",
+  "generatedAtLabel": "2026-12-19 09:00（Asia/Shanghai）",
   "disclaimer": "Meta 归因潜客不等同于 CRM 合格潜客。页面仅展示金麦广告汇总数据，不包含 Token、潜客个人资料、账户调整记录或操作人员信息。因未取得收入数据，本报告不计算 ROAS。",
   "account": {
     "shortName": "金麦",
     "name": "山东金麦矿产品有限公司",
     "currency": "USD",
-    "summary": "12 月 17 日花费 USD 48.35，获得 15 个 Meta 归因潜客；昨日 CPL USD 3.22，链接 CTR 1.82%。",
+    "summary": "12 月 18 日花费 USD 49.77，获得 15 个 Meta 归因潜客；昨日 CPL USD 3.32，链接 CTR 1.77%。",
     "status": {
       "label": "稳定",
       "tone": "neutral"
@@ -15,137 +15,137 @@
     "kpis": [
       {
         "label": "昨日花费",
-        "value": 48.35,
+        "value": 49.77,
         "format": "currency",
-        "note": "较七日日均（USD 49.48）下降 2.3%"
+        "note": "较七日日均（USD 49.08）上升 1.4%"
       },
       {
         "label": "昨日潜客",
         "value": 15,
         "format": "number",
-        "note": "Meta 归因，CPL USD 3.22"
+        "note": "Meta 归因，CPL USD 3.32"
       },
       {
         "label": "昨日链接点击",
-        "value": 287,
+        "value": 310,
         "format": "number",
-        "note": "链接 CTR 1.82%"
+        "note": "链接 CTR 1.77%"
       },
       {
         "label": "昨日展示",
-        "value": 15759,
+        "value": 17523,
         "format": "number",
-        "note": "覆盖 12,813"
+        "note": "覆盖 15,019"
       },
       {
         "label": "七日潜客",
-        "value": 114,
+        "value": 102,
         "format": "number",
-        "note": "七日花费 USD 346.35"
+        "note": "七日花费 USD 343.56"
       },
       {
         "label": "七日 CPL",
-        "value": 3.04,
+        "value": 3.37,
         "format": "currency",
-        "note": "昨日 CPL USD 3.22，较七日高 6.1%"
+        "note": "昨日 CPL USD 3.32，较七日低 1.5%"
       }
     ],
     "adsets": [
       {
-        "name": "潜客 - PAM - 2026.10.8",
-        "spend": 125.56,
-        "linkClicks": 693,
-        "leads": 51,
-        "cpl": 2.46,
-        "linkCtr": 2.01
+        "name": "潜客 - TCCA - 2026.10.8",
+        "spend": 139.42,
+        "linkClicks": 702,
+        "leads": 44,
+        "cpl": 3.17,
+        "linkCtr": 1.46
       },
       {
-        "name": "潜客 - TCCA - 2026.10.8",
-        "spend": 139.71,
-        "linkClicks": 712,
-        "leads": 45,
-        "cpl": 3.1,
-        "linkCtr": 1.54
+        "name": "潜客 - PAM - 2026.10.8",
+        "spend": 117.64,
+        "linkClicks": 616,
+        "leads": 37,
+        "cpl": 3.18,
+        "linkCtr": 1.95
       },
       {
         "name": "潜客 - SAP - 2026.10.8",
-        "spend": 69.41,
-        "linkClicks": 361,
-        "leads": 12,
-        "cpl": 5.78,
-        "linkCtr": 2.43
+        "spend": 69.28,
+        "linkClicks": 386,
+        "leads": 11,
+        "cpl": 6.3,
+        "linkCtr": 2.33
       },
       {
         "name": "潜客 - PAM - 2026.12.15 - 单组广告",
-        "spend": 11.67,
-        "linkClicks": 101,
-        "leads": 6,
-        "cpl": 1.95,
-        "linkCtr": 2.31
+        "spend": 17.22,
+        "linkClicks": 151,
+        "leads": 10,
+        "cpl": 1.72,
+        "linkCtr": 2.41
       }
     ],
     "creatives": [
       {
-        "name": "PAM - 视频1 - 2025.8.8 - 广告副本261203",
-        "spend": 97.36,
-        "leads": 48,
-        "cpl": 2.03,
-        "note": "账户最优（七日 CPL USD 2.03）；昨日仅单组广告组交付 5 潜客、CPL USD 1.02，主组视频1未交付",
+        "name": "TCCA - 视频1 - 2026.9.18",
+        "spend": 80.67,
+        "leads": 25,
+        "cpl": 3.23,
+        "note": "昨日 7 潜客、CPL USD 2.29，账户放量主力",
         "tone": "positive"
       },
       {
-        "name": "TCCA - 视频1 - 2026.9.18",
-        "spend": 75.61,
-        "leads": 24,
-        "cpl": 3.15,
-        "note": "昨日 3 潜客、CPL USD 4.81",
-        "tone": "neutral"
+        "name": "PAM - 视频1 - 2025.8.8 - 广告副本261203",
+        "spend": 79.65,
+        "leads": 35,
+        "cpl": 2.28,
+        "note": "七日 CPL USD 2.28 为账户较优；昨日 4 潜客全部来自单组广告组（CPL USD 1.39），主组视频1未交付",
+        "tone": "positive"
       },
       {
         "name": "PAM - 视频 - 广告副本261208",
-        "spend": 37.47,
-        "leads": 8,
-        "cpl": 4.68,
-        "note": "昨日 3 潜客、CPL USD 4.32，七日 CPL 偏高",
+        "spend": 44.84,
+        "leads": 9,
+        "cpl": 4.98,
+        "note": "昨日 1 潜客、CPL USD 7.61，七日 CPL 偏高",
         "tone": "negative"
       },
       {
-        "name": "TCCA - 视频 - 广告副本261208",
-        "spend": 32.83,
+        "name": "SAP - 单图1 - 2026.11.30",
+        "spend": 32.51,
+        "leads": 5,
+        "cpl": 6.5,
+        "note": "昨日 1 潜客、CPL USD 8.51，七日 CPL 偏高",
+        "tone": "negative"
+      },
+      {
+        "name": "SDIC + TCCA - 单图 - 2026.11.26",
+        "spend": 26.78,
         "leads": 10,
-        "cpl": 3.28,
+        "cpl": 2.68,
+        "note": "昨日 0 潜客（花费 USD 3.75），七日 CPL USD 2.68 稳健",
+        "tone": "positive"
+      },
+      {
+        "name": "TCCA - 视频 - 广告副本261208",
+        "spend": 23.71,
+        "leads": 8,
+        "cpl": 2.96,
         "note": "昨日 0 潜客、无花费",
         "tone": "neutral"
       },
       {
         "name": "SAP - 单图 - 2026.12.3",
-        "spend": 26.13,
-        "leads": 6,
-        "cpl": 4.35,
-        "note": "昨日 0 潜客（花费 USD 0.03）",
+        "spend": 19.51,
+        "leads": 4,
+        "cpl": 4.88,
+        "note": "昨日 0 潜客（花费 USD 0.13）",
         "tone": "neutral"
       },
       {
-        "name": "SAP - 单图1 - 2026.11.30",
-        "spend": 25.5,
-        "leads": 4,
-        "cpl": 6.38,
-        "note": "昨日 2 潜客、CPL USD 5.23，七日 CPL 偏高",
-        "tone": "negative"
-      },
-      {
-        "name": "SDIC + TCCA - 单图 - 2026.11.26",
-        "spend": 23.01,
-        "leads": 10,
-        "cpl": 2.3,
-        "note": "昨日 2 潜客、CPL USD 2.63，表现稳健",
-        "tone": "positive"
-      },
-      {
         "name": "SAP - 单图2 - 2026.11.30",
-        "spend": 15.52,
+        "spend": 15,
         "leads": 1,
-        "cpl": 15.52,
+        "cpl": 15,
         "note": "CPL 显著偏高，昨日 0 潜客",
         "tone": "negative"
       },
@@ -158,38 +158,38 @@
         "tone": "negative"
       },
       {
+        "name": "PAM - 单图2 - 2026.10.22",
+        "spend": 5.97,
+        "leads": 1,
+        "cpl": 5.97,
+        "note": "昨日 1 潜客、CPL USD 5.26",
+        "tone": "neutral"
+      },
+      {
+        "name": "PAM - 单图 - 2026.11.26",
+        "spend": 4.4,
+        "leads": 2,
+        "cpl": 2.2,
+        "note": "昨日 1 潜客、CPL USD 2.92，七日 CPL 偏低",
+        "tone": "positive"
+      },
+      {
         "name": "SAP - 视频 - 2026.12.15",
         "spend": 2.26,
         "leads": 1,
         "cpl": 2.26,
         "note": "新素材起量中，昨日 0 潜客、无花费",
         "tone": "neutral"
-      },
-      {
-        "name": "PAM - 单图 - 2026.11.26",
-        "spend": 1.65,
-        "leads": 1,
-        "cpl": 1.65,
-        "note": "昨日 0 潜客（花费 USD 0.07），样本少",
-        "tone": "neutral"
-      },
-      {
-        "name": "PAM - 单图2 - 2026.10.22",
-        "spend": 0.75,
-        "leads": 0,
-        "cpl": null,
-        "note": "七日 0 潜客，样本极少",
-        "tone": "neutral"
       }
     ],
     "priorities": [
-      "昨日花费 USD 48.35，较七日日均（USD 49.48）下降 2.3%；15 个潜客、CPL USD 3.22，较七日（USD 3.04）回升 6.1%，仍处合理区间。",
-      "单组广告组昨日放量最优（5 潜客、CPL USD 1.02）；PAM 组主推视频1昨日仅单组广告交付（5 潜客）、主组未交付；SAP 组仍最弱（2 潜客、CPL USD 5.24）。",
-      "自 12-15 起无新增广告组、素材或预算/状态变更；「单组广告」与「SAP - 视频 - 2026.12.15」进入第三日，仍在起量。"
+      "昨日花费 USD 49.77，较七日日均（USD 49.08）上升 1.4%；15 个潜客、CPL USD 3.32，较七日（USD 3.37）略降 1.5%，整体平稳。",
+      "单组广告组持续最优（4 潜客、CPL USD 1.39）；TCCA 组量最大（7 潜客、CPL USD 2.83）；PAM 主组视频1连续两日未交付、CPL 冲高；SAP 组仍最弱（1 潜客、CPL USD 8.64）。",
+      "自 12-15 起无新增广告组、素材或预算/状态变更；「单组广告」与「SAP - 视频 - 2026.12.15」进入第四日，仍在起量。"
     ],
     "recommendations": [
-      "单组广告组七日 CPL USD 1.95 表现突出，可考虑加量验证；PAM 主组视频1昨日未交付、CPL 冲高，观察 1–2 天再调整。",
-      "SAP 组七日 CPL USD 5.78 持续最高，昨日仅 2 潜客，建议收紧预算并清理高 CPL 素材（单图1、单图2）。",
+      "单组广告组七日 CPL USD 1.72 持续突出，可考虑加量验证；PAM 主组视频1连续两日未交付，观察 1–2 天再决定换素材或调预算。",
+      "SAP 组七日 CPL USD 6.30 持续最高，昨日仅 1 潜客（CPL USD 8.64），建议收紧预算并清理高 CPL 素材（单图1、单图2）。",
       "用 CRM 合格率复核线索质量；Meta 归因潜客不等同于 CRM 合格潜客。"
     ]
   }
